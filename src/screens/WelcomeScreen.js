@@ -46,7 +46,7 @@ export default function WelcomeScreen() {
       {/* title and punchline */}
       <View style={styles.textContainer}>
         <Text style={styles.title}>WHATS GOING ON!</Text>
-        <Text style={styles.subtitle}>your latest news app</Text>
+        <Text style={styles.subtitle}>your news app for the day!</Text>
       </View>
     </View>
   );
